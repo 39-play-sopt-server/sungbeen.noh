@@ -1,7 +1,7 @@
 {
   "repository": "39-play-sopt-server/sungbeen.noh",
   "author": "SungKong00",
-  "lastSyncedAt": "2026-11-13T19:52:00.868Z",
+  "lastSyncedAt": "2026-11-29T20:41:48.873Z",
   "rounds": [
     {
       "number": 1,
@@ -42,6 +42,30 @@
           "username": "Kyoung-M1N",
           "comments": 5,
           "reviews": 6
+        },
+        {
+          "id": 100751115,
+          "username": "seunghee0321",
+          "comments": 4,
+          "reviews": 1
+        },
+        {
+          "id": 196897931,
+          "username": "guswnsj0112",
+          "comments": 2,
+          "reviews": 2
+        },
+        {
+          "id": 290581249,
+          "username": "isumin418",
+          "comments": 2,
+          "reviews": 1
+        },
+        {
+          "id": 149305644,
+          "username": "ucaeon",
+          "comments": 2,
+          "reviews": 1
         }
       ]
     }

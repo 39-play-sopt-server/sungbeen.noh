@@ -1,7 +1,7 @@
 {
   "repository": "39-play-sopt-server/sungbeen.noh",
   "author": "SungKong00",
-  "lastSyncedAt": "2026-11-29T20:41:48.873Z",
+  "lastSyncedAt": "2026-11-30T08:42:44.432Z",
   "rounds": [
     {
       "number": 1,
@@ -54,6 +54,12 @@
           "username": "guswnsj0112",
           "comments": 2,
           "reviews": 2
+        },
+        {
+          "id": 133748490,
+          "username": "hyorim-jo",
+          "comments": 2,
+          "reviews": 1
         },
         {
           "id": 290581249,

@@ -21,10 +21,11 @@
 | [@Kyoung-M1N](https://github.com/Kyoung-M1N) | LV2 | 5 | 6 |
 | [@seunghee0321](https://github.com/seunghee0321) | LV1 | 4 | 1 |
 | [@guswnsj0112](https://github.com/guswnsj0112) | LV1 | 2 | 2 |
+| [@hyorim-jo](https://github.com/hyorim-jo) | LV1 | 2 | 1 |
 | [@isumin418](https://github.com/isumin418) | LV1 | 2 | 1 |
 | [@ucaeon](https://github.com/ucaeon) | LV1 | 2 | 1 |
 
-집계 데이터 확인 시각(변경 시 저장): 2026-11-29T20:41:48.873Z
+집계 데이터 확인 시각(변경 시 저장): 2026-11-30T08:42:44.432Z
 
 </details>
 <!-- REVIEW-ZOO:END -->
